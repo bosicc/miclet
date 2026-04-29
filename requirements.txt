@@ -1,0 +1,9 @@
+python-dotenv>=1.0.0
+loguru>=0.7.0
+pyobjc-core>=10.3
+pyobjc-framework-Cocoa>=10.3
+pyobjc-framework-Quartz>=10.3
+sounddevice>=0.4.7
+soundfile>=0.12.1
+numpy>=1.26.0
+openai>=1.30.0

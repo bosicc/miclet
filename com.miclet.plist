@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.miclet</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/borys.pratsiuk/proj/miclet/.venv/bin/python</string>
+        <string>/Users/borys.pratsiuk/proj/miclet/miclet.py</string>
+    </array>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>OPENAI_API_KEY</key>
+        <string>PLACEHOLDER</string>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/miclet.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/miclet.log</string>
+</dict>
+</plist>
